@@ -1,0 +1,15 @@
+﻿.student-card {
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.student-card h3 {
+  margin: 0 0 6px;
+}
+
+.student-card div {
+  margin-top: 8px;
+  color: #555;
+}

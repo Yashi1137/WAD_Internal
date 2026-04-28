@@ -1,0 +1,18 @@
+﻿.app {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.page-content {
+  padding-top: 20px;
+}
+
+.students {
+  margin: 20px 0;
+}
+
+.student-list {
+  display: grid;
+  gap: 12px;
+}

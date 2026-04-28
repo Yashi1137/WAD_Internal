@@ -1,0 +1,38 @@
+﻿.auth-box {
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.auth-box h2 {
+  margin-top: 0;
+}
+
+.auth-box label {
+  display: block;
+  margin: 10px 0 0;
+}
+
+.auth-box input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.auth-box button {
+  margin-top: 12px;
+  padding: 10px;
+  width: 100%;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+}
+
+.message {
+  margin-top: 10px;
+  color: #b91c1c;
+}
